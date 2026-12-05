@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Where can biological science take you?</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F7F4;--ink:#14302B;--mute:#4F6761;--card:#FFFFFF;--line:#D3E1D9;--accent:#2E7D5B;--on-accent:#FFFFFF;--pop:#F4C542;--pop-ink:#3A2F00;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1B18;--ink:#E6F0EB;--mute:#9DB5AD;--card:#172723;--line:#27403A;--accent:#5CC49A;--on-accent:#0F1B18;--pop:#F4C542;--pop-ink:#3A2F00}}
+:root[data-theme="dark"]{--bg:#0F1B18;--ink:#E6F0EB;--mute:#9DB5AD;--card:#172723;--line:#27403A;--accent:#5CC49A;--on-accent:#0F1B18}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.55}
+main{max-width:640px;margin:0 auto;padding:28px 20px 64px}
+h1,h2,h3{font-family:"Bricolage Grotesque","Avenir Next",system-ui,sans-serif;line-height:1.12;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.1rem,9vw,3.1rem);font-weight:700}
+h2{font-size:1.55rem;font-weight:700}
+h3{font-size:1.2rem;font-weight:700}
+p{margin:0 0 1em;max-width:62ch}
+.mute{color:var(--mute)}
+.btn{font:inherit;font-weight:600;background:var(--accent);color:var(--on-accent);border:0;border-radius:999px;padding:14px 26px;cursor:pointer;min-height:48px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn:focus-visible,.opt:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--pop);outline-offset:2px}
+.hero{padding:24px 0 8px}
+.hero .hl{background:linear-gradient(transparent 62%,var(--pop) 62%);color:inherit;padding:0 .1em}
+.tree{margin:30px 0 8px;border-left:3px solid var(--accent);padding-left:18px}
+.tree div{margin-bottom:14px}.tree b{display:block}
+.opt{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:15px 16px;margin:0 0 10px;cursor:pointer;min-height:52px}
+.opt:hover{border-color:var(--accent)}
+.bar{height:6px;background:var(--line);border-radius:6px;margin:0 0 22px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .3s}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:18px;margin:0 0 14px}
+.card.top{border-color:var(--accent);border-width:2.5px}
+.tag{display:inline-block;background:var(--pop);color:var(--pop-ink);font-weight:600;font-size:.85rem;border-radius:999px;padding:2px 12px;margin-bottom:10px}
+ul{margin:.3em 0 1em;padding-left:1.2em}li{margin-bottom:.25em}
+details{border-top:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:600}
+a{color:var(--accent);font-weight:500}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.note{font-size:.92rem;color:var(--mute);border-left:3px solid var(--pop);padding-left:12px;margin:24px 0}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+:root{--bg:#F7F5FA;--ink:#1F1B3B;--mute:#5B5878;--card:#FFFFFF;--line:#DDD8EA;--accent:#3B3A8C;--on-accent:#FFFFFF;--pop:#E8688F;--pop-ink:#FFFFFF}
+@media (prefers-color-scheme:dark){:root:not([data-theme='light']){--bg:#15132B;--ink:#ECE9F7;--mute:#A9A5C6;--card:#1E1B3B;--line:#34305A;--accent:#A9A6FF;--on-accent:#15132B;--pop:#F08BAA;--pop-ink:#15132B}}
+:root[data-theme='dark']{--bg:#15132B;--ink:#ECE9F7;--mute:#A9A5C6;--card:#1E1B3B;--line:#34305A;--accent:#A9A6FF;--on-accent:#15132B;--pop:#F08BAA;--pop-ink:#15132B}
+body{font-family:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6}
+h1,h2,h3{font-family:'Young Serif',Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:0;line-height:1.2}
+h1{font-size:clamp(2.1rem,9vw,3.2rem)}
+h2{font-size:1.65rem}
+h3{font-size:1.25rem}
+.btn{border-radius:4px;padding:14px 24px}
+.btn.ghost{border:1.5px solid var(--ink)}
+.opt{border:0;border-left:4px solid var(--line);border-radius:4px;padding:16px}
+.opt:hover{border-left-color:var(--pop)}
+.bar{height:3px;border-radius:0}
+.bar i{background:var(--pop)}
+.tree{border-left-color:var(--pop)}
+.note{border-left-color:var(--pop)}
+.card{background:transparent;border:0;border-top:3px solid var(--line);border-radius:0;padding:20px 0 6px;margin-bottom:28px}
+.card.top{background:var(--accent);color:var(--on-accent);border-top:0;border-radius:6px;padding:22px 20px 10px}
+.card.top details{border-top-color:rgba(255,255,255,.3)}
+.tag{background:none;color:inherit;padding:0 0 2px;border-radius:0;border-bottom:2px solid var(--pop);font-weight:600;margin-bottom:12px}
+.hero svg{display:block;width:100%;max-width:340px;margin:0 0 26px}
+.hero .c{fill:var(--pop);opacity:.3}
+.hero .n{fill:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<section id="intro" class="hero">
+  <svg viewBox='0 0 340 110' role='img' aria-label='Stylised cells with nuclei'><circle class='c' cx='36' cy='48' r='30'/><circle class='n' cx='42' cy='44' r='9'/><circle class='c' cx='88' cy='70' r='24'/><circle class='n' cx='84' cy='74' r='7'/><circle class='c' cx='132' cy='36' r='28'/><circle class='n' cx='128' cy='32' r='8'/><circle class='c' cx='178' cy='72' r='30'/><circle class='n' cx='184' cy='68' r='9'/><circle class='c' cx='226' cy='38' r='24'/><circle class='n' cx='222' cy='42' r='7'/><circle class='c' cx='268' cy='68' r='28'/><circle class='n' cx='264' cy='72' r='8'/><circle class='c' cx='312' cy='40' r='24'/><circle class='n' cx='316' cy='36' r='7'/></svg>
+  <h1>What can you do with a biological science degree?</h1>
+  <p>Seven questions about what you like doing. You get the honours programmes at the University of Colombo’s Faculty of Science that fit best, the jobs they lead to, and how AI is changing that work.</p>
+  <p class="mute">No sign-up. It takes about two minutes.</p>
+  <button class="btn" id="start">Start the quiz</button>
+  <div class="tree">
+    <h3>How the degree branches</h3>
+    <div><b>First two years</b>Everyone studies Zoology, Plant Sciences, Environmental Science and Chemistry, and adds either Computer Science or Nuclear Science.</div>
+    <div><b>After that</b>Apply for a 4-year honours degree (selected on merit) or take the 3-year general degree.</div>
+    <div><b>Honours options</b>There are 17 honours programmes, far more than the three subjects you start with. The quiz helps you see which ones to look at first.</div>
+  </div>
+</section>
+
+<section id="quiz" hidden>
+  <div class="bar"><i id="prog"></i></div>
+  <p class="mute" id="qnum"></p>
+  <h2 id="qtext"></h2>
+  <div id="opts"></div>
+  <button class="btn ghost" id="back">Back</button>
+</section>
+
+<section id="result" hidden>
+  <h2>Your best-fit directions</h2>
+  <p class="mute">Based on your answers. There’s no wrong result, so open the cards and see which ones make you curious.</p>
+  <div id="cards"></div>
+  <div class="row"><button class="btn" id="retake">Retake the quiz</button></div>
+
+  <h2 style="margin-top:44px">What AI means for biology careers</h2>
+  <p>AI is changing the work in these fields, not removing the need for biologists. Researchers who studied what happened when AlphaFold arrived describe it as a tool that makes scientists more productive rather than replacing them.</p>
+  <p>The pattern is similar across paths. AI takes over routine analysis, like reading images, running pipelines and screening data. People keep the parts that need judgement: choosing the question, designing the experiment, collecting samples in the field, and deciding whether a result can be trusted.</p>
+  <p>Biologists who add data skills are among the most in demand, according to career guides. So the safest plan is to pick a direction you enjoy and add one computing skill to it.</p>
+  <h3>Skills that help on every path</h3>
+  <ul><li>Basic Python or R</li><li>Statistics</li><li>Scientific writing</li><li>Solid lab or field fundamentals</li><li>Checking AI output instead of trusting it</li></ul>
+  <details><summary>Sources for this section</summary><ul>
+  <li><a href="https://insight.kellogg.northwestern.edu/article/what-happens-when-ai-transforms-a-specialized-field-overnight" target="_blank" rel="noopener">Kellogg Insight: what happens when AI transforms a specialized field</a></li>
+  <li><a href="https://www.careerexplorer.com/careers/bioinformatics-scientist/ai-impact/" target="_blank" rel="noopener">CareerExplorer: AI impact on bioinformatics, molecular biology, biochemistry and conservation roles</a></li>
+  <li><a href="https://www.cl.cam.ac.uk/~avsm2/2024-ai-conhorizon/" target="_blank" rel="noopener">Horizon scan: AI in conservation (Trends in Ecology &amp; Evolution, 2025)</a></li>
+  <li><a href="https://research.chalmers.se/publication/552425/file/552425_Fulltext.pdf" target="_blank" rel="noopener">Rethinking bioinformatics expertise in the era of AI (npj Digital Medicine, 2026)</a></li>
+  <li><a href="https://nid.nsf.gov.lk/homedashboard" target="_blank" rel="noopener">National Science Foundation: research institutes in Sri Lanka</a></li>
+  <li><a href="https://mbcbt.kln.ac.lk/" target="_blank" rel="noopener">University of Kelaniya: postgraduate Biochemistry and Biotechnology</a></li>
+  </ul><p class="mute">Growth figures are US projections. Sri Lankan job markets differ, so ask people working locally.</p></details>
+
+  <h2 style="margin-top:44px">Questions worth asking a senior or lecturer</h2>
+  <ul>
+    <li>Where did people from this programme end up working after graduating?</li>
+    <li>What does a normal week look like: lab, field, computer, or lectures?</li>
+    <li>Which skills (programming, statistics, lab techniques) matter most?</li>
+    <li>What would you do differently when choosing your subjects?</li>
+  </ul>
+
+  <h2 style="margin-top:36px">All 17 honours programmes</h2>
+  <p class="mute">Each link opens the faculty’s own page for that programme.</p>
+  <div id="all"></div>
+
+  <p class="note">This is a starting guide, not official advice. Career paths change, so check each programme’s page and talk to people who’ve done it before you decide.</p>
+
+  <p class="note" id="priv" hidden>This page counts anonymous visits so the person who made it can see whether it’s useful. It uses no cookies and collects no personal details.</p>
+  <div id="fb" hidden>
+    <h3>What was missing?</h3>
+    <p>If something here felt wrong or incomplete, tell me and I’ll improve it.</p>
+    <a id="fblink" class="btn" style="display:inline-block;text-decoration:none" href="#">Send feedback</a>
+  </div>
+</section>
+</main>
+
+<script>
+// Add a WhatsApp or email link here to show the feedback button, e.g. "https://wa.me/94XXXXXXXXX"
+const FEEDBACK_URL = "";
+// Visit counting with GoatCounter (free, no cookies). Put your site code here, e.g. "biopathways". Leave empty to turn it off.
+const ANALYTICS_CODE = "antaeuscode";
+function track(n){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:n,title:n,event:true})}catch(e){}}
+if(ANALYTICS_CODE){const gs=document.createElement('script');gs.async=true;gs.dataset.goatcounter='https://'+ANALYTICS_CODE+'.goatcounter.com/count';gs.src='https://gc.zgo.at/count.js';document.head.appendChild(gs);document.getElementById('priv').hidden=false}
+
+const P = {
+  mol:{n:"Molecular biology and biotechnology",d:"How cells, genes and proteins work, and how that knowledge becomes medicines, tests and crops.",
+    progs:["Biochemistry & Molecular Biology","Molecular Biology & Biotechnology","Immunology & Integrative Molecular Biology","Plant Biotechnology"],
+    c:["Research labs and institutes","Biotech and pharmaceutical companies","Diagnostic and genetic testing labs","Postgraduate study (MSc or PhD) and academia"]},
+  micro:{n:"Microbiology",d:"Bacteria, fungi and viruses, and how we use or control them in health, food and industry.",
+    progs:["Applied Microbiology"],
+    c:["Quality control in food, beverage and pharma","Medical and public health labs","Water and waste treatment","Fermentation and biotech industry"]},
+  data:{n:"Data and computing in biology",d:"Using programming and statistics to find answers in biological and chemical data.",
+    progs:["Bioinformatics","Computational Chemistry"],
+    c:["Bioinformatician or research data analyst","Health and biotech data roles","Research computing","Remote and international roles, since this skill travels well"]},
+  env:{n:"Environment and sustainability",d:"Understanding ecosystems and human impact, and solving environmental problems.",
+    progs:["Environmental Science","Horticulture & Sustainable Landscaping","Business & Environment"],
+    c:["Environmental consultancy and impact assessment","Conservation and NGO work","Government environment agencies","Sustainability roles inside companies"]},
+  bio:{n:"Plants, animals and ecosystems",d:"Deep study of living organisms, in the field, in the lab and in the collection room.",
+    progs:["Zoology","Plant Science"],
+    c:["Wildlife and conservation work","Agriculture and plantation research","Museums, gardens and research institutes","Teaching and academia"]},
+  chem:{n:"Chemistry and laboratory science",d:"Analysing and making substances, with precise lab work at the centre.",
+    progs:["Chemistry","Pharmacy"],
+    c:["Analytical and quality-control labs","Pharmaceutical and manufacturing industry","Research and testing laboratories","Postgraduate study and academia"]},
+  health:{n:"Health and nuclear science",d:"Science applied to medicine, radiation and patient care.",
+    progs:["Nuclear Medical Science","Nuclear Technology","Pharmacy"],
+    c:["Hospital and clinical lab settings","Radiation safety and regulation","Medical technology","Pharmacy-related roles"]},
+  biz:{n:"Science and business",d:"Combining scientific knowledge with management, so you can run projects, products and organisations.",
+    progs:["Science & Management","Business & Environment"],
+    c:["Project and product management in science companies","Sustainability and regulatory consulting","Starting your own science-based venture","Science communication and policy"]}
+};
+const ALL=[
+["Applied Microbiology","https://science.cmb.ac.lk/undergraduate-programmes/internal-bsc-programmes/bsc-honours-in-applied-microbiology/"],
+["Biochemistry & Molecular Biology","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-biochemistry-molecular-biology/"],
+["Bioinformatics","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-bioinformatics/"],
+["Business and Environment","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-business-and-environment/"],
+["Chemistry","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-chemistry/"],
+["Computational Chemistry","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-computational-chemistry/"],
+["Environmental Science","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-environmental-science/"],
+["Horticulture and Sustainable Landscaping","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-horticulture-and-sustainable-landscaping/"],
+["Immunology & Integrative Molecular Biology","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-immunology-integrative-molecular-biology/"],
+["Molecular Biology and Biotechnology","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-molecular-biology-biotechnology/"],
+["Nuclear Medical Science","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-nuclear-medical-science/"],
+["Nuclear Technology","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-nuclear-technology/"],
+["Pharmacy","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-pharmacy/"],
+["Plant Biotechnology","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-plant-biotechnology/"],
+["Plant Science","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-plant-sciences/"],
+["Science and Management","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-science-and-management/"],
+["Zoology","https://science.cmb.ac.lk/academic/undergraduate-programs/honours-general-degrees/bsc-honours-in-zoology/"]
+];
+const li=a=>'<ul>'+a.map(t=>'<li>'+t+'</li>').join('')+'</ul>';
+const dt=(s,b)=>'<details><summary>'+s+'</summary>'+b+'</details>';
+const X={
+mol:{r:['<b>Research scientist.</b> Designs and runs experiments on genes, proteins and cells in an institute, company or university.','<b>Diagnostic lab scientist.</b> Runs and interprets genetic and clinical tests.','<b>Biotech or pharma R&D scientist.</b> Helps develop medicines, vaccines and tests.','<b>Patent, consulting or science-writing roles.</b> A research background is valued well beyond the lab.'],
+l:['University institutes such as the Institute of Biochemistry, Molecular Biology and Biotechnology at Colombo','Sri Lanka Institute of Biotechnology and the Industrial Technology Institute','Medical Research Institute','Postgraduate study, for example the MSc in Biochemistry and Biotechnology at Kelaniya'],
+a:['Predicting protein structures (AlphaFold has predicted over 200 million), screening compounds on a computer, and first-pass genomic analysis.','Designing an experiment that tests a new idea, running it in the lab, and deciding what an unexpected result means.','Python or R, bioinformatics, large genomic datasets, and gene-editing methods such as CRISPR. Industry demand is growing, while academic posts stay competitive.']},
+micro:{r:['<b>Quality control microbiologist.</b> Tests food, drink and medicines for contamination and safety.','<b>Clinical or public health lab scientist.</b> Identifies infections and tracks outbreaks.','<b>Water and environmental microbiologist.</b> Monitors and treats water and waste.','<b>Bioprocess technologist.</b> Runs fermentation and production in biotech and food industry.'],
+l:['Medical Research Institute and hospital or private diagnostic labs','Industrial Technology Institute','Pharmaceutical and food manufacturers','Water and environmental authorities'],
+a:['Automated image analysis, such as counting cells or colonies, and routine statistics.','Designing the experiment, noticing an odd result, and being accountable for results that people’s health depends on.','Statistics, lab automation, good laboratory practice (GLP), and basic Python or R.']},
+data:{r:['<b>Bioinformatician.</b> Builds and runs analysis of DNA, RNA and protein data.','<b>Health or biotech data analyst.</b> Turns biological and clinical data into decisions.','<b>Computational chemist.</b> Simulates molecules to guide drug and material design.','<b>AI for drug discovery or clinical AI.</b> A newer team type inside pharma and health-tech companies.'],
+l:['University research groups and institutes such as the Industrial Technology Institute','Sri Lanka Institute of Biotechnology','Remote or international roles, since this skill travels well','Postgraduate study abroad, which many senior roles ask for (often an MSc or PhD)'],
+a:['Writing boilerplate code, annotating genomes and running standard analysis pipelines.','Building and validating the AI tools themselves, judging whether a result is scientifically valid, and leading complex discoveries. The role is shifting from running workflows to designing AI.','Strong statistics and programming foundations, single-cell analysis, machine learning for drug discovery, and combining different data types (multi-omics).']},
+env:{r:['<b>Environmental consultant.</b> Assesses the impact of projects and advises on compliance.','<b>Conservation scientist.</b> Monitors species and habitats and plans protection.','<b>GIS and remote sensing analyst.</b> Maps land, water and habitat change from satellite and drone data.','<b>Sustainability officer.</b> Cuts the environmental footprint of a company or organisation.'],
+l:['Central Environmental Authority','National Aquatic Resources Research and Development Agency (NARA)','National Building Research Organisation','Conservation NGOs, environmental consultancies and university research groups'],
+a:['Identifying species from camera-trap photos and sound recordings (tools such as Wildlife Insights and BirdNET), analysing satellite data in Google Earth Engine, and reading eDNA results.','Fieldwork, building trust with local communities, and ethical calls between competing land uses.','GIS and remote sensing, R or Python, eDNA methods and drone surveys. Climate adaptation, carbon accounting and biodiversity credits are growing niches.']},
+bio:{r:['<b>Field biologist.</b> Surveys and studies wild animals and plants.','<b>Plant or crop scientist.</b> Researches crops, plantations and plant health.','<b>Botanist or curator.</b> Works in herbaria, gardens and museums.','<b>Lecturer or researcher.</b> Teaches and publishes in a university or institute.'],
+l:['Tea, Rubber and Coconut Research Institutes','Horticultural Crops Research and Development Institute','Veterinary Research Institute','NARA for aquatic life, plus wildlife and forest departments and universities'],
+a:['Sorting camera-trap images and audio recordings, predicting where species live, and detecting species from DNA in water or soil samples.','Collecting the data in the first place: field surveys, handling animals, health checks and reading a landscape. AI processes data but can’t collect it.','Species identification, R or Python, GIS, camera-trap and bioacoustic tools, and eDNA workflows.']},
+chem:{r:['<b>Analytical chemist.</b> Measures what is in a sample, from medicines to tea to water.','<b>Quality control or assurance officer.</b> Keeps products consistent and safe.','<b>Product development chemist.</b> Formulates new products and improves processes.','<b>Research scientist.</b> Works on new materials, compounds and methods.'],
+l:['Industrial Technology Institute','Sri Lanka Institute of Nanotechnology (SLINTEC)','Pharmaceutical and manufacturing companies','Tea Research Institute and the Institute of Chemistry, Sri Lanka'],
+a:['Screening billions of candidate compounds on a computer, predicting how molecules interact, and routine data analysis.','Research design, testing computer predictions in the lab, and interpreting what a discovery means. Chemists who work well with these tools become more productive and more valuable.','Computational chemistry basics, lab automation, and the habit of validating predictions with real experiments. US projections for biochemists show growth of about 11 percent through 2034.']},
+health:{r:['<b>Hospital or clinical lab scientist.</b> Runs and checks the tests doctors depend on.','<b>Radiation safety or nuclear medicine specialist.</b> Keeps imaging and treatment with radiation safe.','<b>Pharmaceutical roles.</b> Production, quality, regulation and drug information.','<b>Healthcare management.</b> A science background helps in running labs and health services.'],
+l:['Sri Lanka Atomic Energy Board','Medical Research Institute','Hospitals and private laboratories','Pharmaceutical manufacturers'],
+a:['Automated image analysis and routine statistics.','Hands-on clinical and radiation work, where regulated, accountable people have to sign off the results (general view, check with people in the field).','Data literacy, regulatory knowledge, and getting comfortable with AI tools used in medical imaging.']},
+biz:{r:['<b>Project or product manager.</b> Leads teams in science, food or health companies.','<b>Regulatory or quality specialist.</b> Makes sure products meet the rules.','<b>Consultant, patent or science journalist.</b> Uses scientific depth in advice, law and writing.','<b>Founder.</b> Builds a science-based startup.'],
+l:['Pharmaceutical, food and agriculture companies','Consultancies and the Sri Lanka Inventors Commission','Startups and incubators','Postgraduate business or management study'],
+a:['Summarising literature, drafting reports and routine analysis.','Judgement, ethics and regulatory accountability. Teams need people who understand both the science and the tools.','AI literacy alongside deep science knowledge. Hiring is growing at AI drug discovery firms, digital health companies and synthetic biology startups.']}
+};
+const Q=[
+["Pick a perfect afternoon.",[["Running an experiment in the lab",{mol:2,micro:2,chem:2}],["Out in a forest, garden or coast with a notebook",{bio:3,env:2}],["Finding patterns in a dataset on my laptop",{data:3}],["Planning how to turn an idea into something real",{biz:3}]]],
+["Which first-two-years subject do you enjoy (or expect to enjoy) most?",[["Zoology",{bio:3,health:1}],["Plant Sciences",{bio:2,mol:1,env:1}],["Environmental Science",{env:3}],["Chemistry",{chem:3,mol:1}],["Computer Science",{data:3}]]],
+["Which kind of problem pulls you in?",[["How the body fights disease",{mol:2,micro:2,health:2}],["Protecting nature, food and water",{env:3,bio:2}],["Creating new medicines or materials",{chem:3,health:1,mol:1}],["Making organisations and projects work",{biz:3}]]],
+["How do you like to work?",[["Careful, precise bench work",{chem:2,mol:2,micro:2}],["Fieldwork and being outdoors",{bio:2,env:3}],["Coding and analysis",{data:3}],["Talking to people and coordinating",{biz:3,health:1}]]],
+["Where could you picture yourself in ten years?",[["A university or research institute",{mol:2,bio:1,chem:1,data:1}],["A hospital, clinic or pharma company",{health:3,micro:1,chem:1}],["A company or my own startup",{biz:3,data:1}],["A conservation group or government agency",{env:3,bio:2}]]],
+["How do you feel about maths and programming?",[["I love them",{data:3}],["Fine when I need them",{mol:1,env:1,chem:1,biz:1}],["I’d rather keep them minimal",{bio:2,micro:1,health:1}]]],
+["Which headline would you click first?",[["New vaccine target discovered",{mol:2,micro:2,health:2}],["Rare species found again after 30 years",{bio:3,env:2}],["AI predicts how a protein folds",{data:3,mol:1}],["Startup turns farm waste into packaging",{biz:2,env:2,chem:1}]]]
+];
+const $=id=>document.getElementById(id);
+let step=0,answers=[];
+const show=id=>{["intro","quiz","result"].forEach(s=>$(s).hidden=s!==id);window.scrollTo(0,0)};
+function renderQ(){
+  const [t,o]=Q[step];
+  $("qnum").textContent="Question "+(step+1)+" of "+Q.length;
+  $("qtext").textContent=t;
+  $("prog").style.width=((step)/Q.length*100)+"%";
+  $("back").hidden=step===0;
+  const box=$("opts");box.innerHTML="";
+  o.forEach((x,i)=>{const b=document.createElement("button");b.className="opt";b.textContent=x[0];
+    b.onclick=()=>{answers[step]=i;if(step<Q.length-1){step++;renderQ()}else finish()};box.appendChild(b)});
+}
+function finish(){
+  const s={};Object.keys(P).forEach(k=>s[k]=0);
+  answers.forEach((a,qi)=>{const w=Q[qi][1][a][1];for(const k in w)s[k]+=w[k]});
+  const order=Object.keys(P).sort((a,b)=>s[b]-s[a]).slice(0,3);
+  track('quiz-complete');track('top-result-'+order[0]);
+  const cards=$("cards");cards.innerHTML="";
+  order.forEach((k,i)=>{const p=P[k];const d=document.createElement("div");d.className="card"+(i===0?" top":"");
+    d.innerHTML=(i===0?'<span class="tag">Closest match</span>':'')+"<h3></h3><p></p><b>Honours programmes to look at</b><ul></ul><b>Where it can lead</b><ul></ul>";
+    d.querySelector("h3").textContent=p.n;d.querySelector("p").textContent=p.d;
+    const uls=d.querySelectorAll("ul");
+    p.progs.forEach(x=>{const l=document.createElement("li");l.textContent=x;uls[0].appendChild(l)});
+    p.c.forEach(x=>{const l=document.createElement("li");l.textContent=x;uls[1].appendChild(l)});
+    const x=X[k];const ex=document.createElement('div');
+    ex.innerHTML=dt('Real roles',li(x.r))+dt('Where to look in Sri Lanka',li(x.l))+dt('How AI changes this path','<p><b>AI already does:</b> '+x.a[0]+'</p><p><b>Still needs a person:</b> '+x.a[1]+'</p><p><b>Skills to add:</b> '+x.a[2]+'</p>');
+    d.appendChild(ex);cards.appendChild(d)});
+  const all=$("all");all.innerHTML="";
+  const det=document.createElement("details");det.innerHTML="<summary>Show the full list</summary>";
+  const ul=document.createElement("ul");
+  ALL.forEach(([n,u])=>{const l=document.createElement("li");const a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener";a.textContent=n;l.appendChild(a);ul.appendChild(l)});
+  det.appendChild(ul);all.appendChild(det);
+  if(FEEDBACK_URL){$("fb").hidden=false;$("fblink").href=FEEDBACK_URL;$("fblink").onclick=()=>track('feedback-click')}
+  show("result");
+}
+$("start").onclick=()=>{track('quiz-start');step=0;answers=[];renderQ();show("quiz")};
+$("back").onclick=()=>{if(step>0){step--;renderQ()}};
+$("retake").onclick=()=>{track('quiz-retake');step=0;answers=[];renderQ();show("quiz")};
+</script>
+</body>
+</html>
